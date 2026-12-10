@@ -1,0 +1,18 @@
+title: Raspberry Pi'ınızda yapay zekâ tabanlı bir görüntü oluşturucu çalıştırın.
+hero_image: images/banner.png
+description: Raspberry Pi bilgisayarınıza Stable Diffusion AI görüntü oluşturma modelini kurun ve çalıştırın!
+version: 4
+listed: true
+copyedit: false
+last_tested: "2022-05-19"
+steps:
+  - 
+    title: Yapacaklarınız
+  - 
+    title: Modeli Raspberry Pi'ınıza kurun.
+    completion:
+      - engaged
+  - 
+    title: Komut dosyasını çalıştırın
+    completion:
+      - external
