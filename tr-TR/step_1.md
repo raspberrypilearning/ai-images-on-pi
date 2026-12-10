@@ -6,30 +6,35 @@ Bu öğrenme kaynağı 13 yaşın altındaki öğrenciler için önerilmemektedi
 
 ![Resim, büyük, anlamlı gözleri ve pembe burnu olan kabarık turuncu ve beyaz bir yavru kedinin yakın çekimini göstermektedir. Kedi yavrusu, patilerini altına kıvırmış halde tahta bir yüzeyin üzerinde uzanıyor ve boynunda pembe bir fiyonk var. Yavru kedinin arkasında, rustik, çuval beziyle sarılmış bir demet içinde lavanta dalları bulunuyor ve bu da sahneye yumuşak, doğal bir arka plan katıyor. Aydınlatma sıcak tonlarda; yavru kedinin yumuşak tüylerini öne çıkarıyor ve sıcacık, huzurlu bir atmosfer yaratıyor.](images/cat.jpg)
 
-## --- collapse ---
-
-## başlık: YouTube hesabınız yok mu? Videoları indirin!
+--- collapse ---
+---
+title: YouTube hesabınız yok mu? Videoları indirin!
+---
 
 Bu projeye ait tüm kaynakları [buraya tıklayarak](https://rpf.io/p/en/ai-images-on-pi-go){:target="_blank"} indirebilirsiniz.
 
-\--- /collapse ---
+
+--- /collapse ---
 
 Yapay zekâ ile görüntü oluşturmanın heyecan verici dünyasına hoş geldiniz!
 
 Bu adımları izleyerek, Raspberry Pi'ınıza yerel olarak Stable Diffusion XL görüntü oluşturma modelini kuracaksınız. This will let you create amazing images of anything you can imagine!
 
-## --- collapse ---
-
-## başlık: Nelere ihtiyacınız var
+--- collapse ---
+---
+title: Nelere ihtiyacınız var
+---
 
 - En az 32 GB depolama alanına sahip bir mikro SD kart takılı bir Raspberry Pi 4 veya 5.
 - Raspberry Pi için internet bağlantısına erişim
 
-\--- /collapse ---
 
-## --- collapse ---
+--- /collapse ---
 
-## title: Neden daha büyük yaştaki öğrencilerin bu projeyi kullanmasını öneriyoruz?
+--- collapse ---
+---
+title: Neden daha büyük yaştaki öğrencilerin bu projeyi kullanmasını öneriyoruz?
+---
 
 Kişisel bilgilerinizi nasıl güvende tutabileceğinizi anlamak önemlidir. Raspberry Pi, verilerinizin ve gizliliğinizin korunması konusunda son derece titiz davranmaktadır; bu nedenle bu projeyi yalnızca 13 yaşından büyük kişilere öneriyoruz.
 
@@ -43,4 +48,4 @@ Ancak, üretken yapay zekânın bazen **doğru, adil veya uygun olmayan içerikl
 
 Üretken yapay zekâ ile öğrenmenin ve yaratmanın keyfini çıkarın!
 
-\--- /collapse ---
+--- /collapse ---

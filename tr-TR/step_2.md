@@ -7,7 +7,8 @@
   </div>
 </html>
 
-\--- task ---
+
+--- task ---
 
 Başlamak için öncelikle terminale erişmeniz gerekiyor. Bunu terminal simgesine tıklayarak yapabilirsiniz:
 
@@ -15,22 +16,21 @@ Başlamak için öncelikle terminale erişmeniz gerekiyor. Bunu terminal simgesi
 
 ya da <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd> tuşlarına basarak.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Terminal penceresine şunu yazın:
 
 ```bash
 wget -qO- rpf.io/install-sd | bash
 ```
-
 <kbd>Giriş</kbd> tuşuna basın ve modelin indirilip yüklenmesini bekleyin. Bu biraz zaman alabilir.
 
-\--- /task ---
+--- /task ---
 
-\--- task ---
+--- task ---
 
 Kurulum tamamlandığında, terminal komutu tekrar görünecektir.
 
-\--- /task ---
+--- /task ---
