@@ -1,0 +1,16 @@
+1
+00:00:02,720 --> 00:00:05,355
+Tek bir tıkla yükleyin.
+
+2
+00:00:06,000 --> 00:00:09,709
+[Müzik]
+
+3
+00:00:19,462 --> 00:00:22,129
+Bu tıkla Stable Diffusion'ı çalıştırın.
+
+4
+00:00:22,635 --> 00:00:24,366
+Artık komut vermeye hazırsınız.
+
