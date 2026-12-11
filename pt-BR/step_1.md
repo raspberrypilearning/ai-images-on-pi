@@ -6,33 +6,30 @@ Este recurso de aprendizagem não é recomendado para alunos menores de 13 anos.
 
 ![A imagem mostra um primeiro plano de um gatinho fofo laranja e branco com olhos grandes, expressivos e um nariz rosa. O gatinho está descansando em uma superfície de madeira com as patas dobradas para baixo, usando um laço rosa em volta do pescoço. Atrás do gatinho, há raminhos de lavanda em um pacote rústico envolto em estopa, adicionando um fundo suave e natural à cena. A iluminação é quente, realçando o pelo macio do gatinho e criando uma atmosfera aconchegante e serena.](images/cat.jpg)
 
---- collapse ---
----
-title: Sem YouTube? Baixe os vídeos!
----
+## --- collapse ---
 
-Você pode baixar todos os recursos para esse projeto [clicando aqui](https://rpf.io/p/pt-BR/ai-images-on-pi-go){:target="_blank"}.
+## título: Sem YouTube? Baixe os vídeos!
 
---- /collapse ---
+Você pode baixar todos os recursos para esse projeto [clicando aqui](https://rpf.io/p/en/ai-images-on-pi-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Bem-vindo ao emocionante mundo da geração de imagens de IA!
 
 Seguindo estas etapas, você instalará um modelo de geração de imagens do Stable Diffusion XL localmente no seu Raspberry Pi. Isso permitirá que você crie imagens incríveis de qualquer coisa que você possa imaginar!
 
---- collapse ---
----
-title: Você vai precisar
----
+## --- collapse ---
+
+## título: Você vai precisar
 
 - Um Raspberry Pi 4 ou 5 com um cartão micro SD com **pelo menos** 32 GB de armazenamento
 - Acesso à conexão de internet para o Raspberry Pi
 
---- /collapse ---
+\--- /collapse ---
 
---- collapse ---
----
-title: Por que recomendamos que alunos mais velhos usem este recurso?
----
+## --- collapse ---
+
+## title: Por que recomendamos que alunos mais velhos usem este recurso?
 
 É importante entender como você pode manter suas informações pessoais seguras. A Raspberry Pi Foundation é muito cuidadosa em proteger seus dados e sua privacidade, por isso que só recomendamos este projeto se você tiver mais de 13 anos.
 
@@ -46,4 +43,4 @@ Também é importante saber que a IA generativa às vezes pode criar **conteúdo
 
 Divirta-se aprendendo e criando com IA Generativa!
 
---- /collapse ---
+\--- /collapse ---

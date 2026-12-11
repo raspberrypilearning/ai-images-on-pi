@@ -6,12 +6,13 @@ listed: true
 copyedit: false
 last_tested: "2022-05-19"
 steps:
-  - title: Você vai fazer
-  - title: Instale o modelo no seu Raspberry Pi
+  - 
+    title: Você vai fazer
+  - 
+    title: Instale o modelo no seu Raspberry Pi
     completion:
-    - engaged
-  - title: Execute o script
+      - engaged
+  - 
+    title: Execute o script
     completion:
-    - internal
-    completion:
-    - external
+      - external
