@@ -7,7 +7,7 @@
   </div>
 </html>
 
---- task ---
+\--- task ---
 
 Para começar, precisas de aceder ao terminal. Podes fazê-lo ao clicar no ícone do terminal:
 
@@ -15,22 +15,22 @@ Para começar, precisas de aceder ao terminal. Podes fazê-lo ao clicar no ícon
 
 ou ao pressionar <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>T</kbd>.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Escreve na janela do terminal:
 
-``` bash
+```bash
 wget -qO- rpf.io/install-sd | bash
 ```
 
 Pressiona <kbd>Enter</kbd> e espera que o modelo descarregue e instale. Isto pode demorar um pouco.
 
---- /task ---
+\--- /task ---
 
---- task ---
+\--- task ---
 
 Quando a instalação estiver concluída, o prompt do terminal voltará a aparecer.
 
---- /task ---
+\--- /task ---
