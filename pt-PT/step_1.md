@@ -6,33 +6,30 @@ Este recurso de aprendizagem não é recomendado para alunos com menos de 13 ano
 
 ![A imagem mostra um plano próximo de um gatinho fofo laranja e branco com olhos grandes, expressivos e um nariz cor-de-rosa. O gatinho descansa sobre uma superfície de madeira com as patas enfiadas para baixo, usa um laço cor-de-rosa à volta do pescoço. Atrás do gatinho, há ramos de alfazema num pacote rústico e envolvido em serapilheira, adicionando um fundo suave e natural à cena. A iluminação é quente, realça o pelo macio do gatinho e cria uma atmosfera aconchegante e serena.](images/cat.jpg)
 
---- collapse ---
----
-title: Não tens Youtube? Descarrega estes vídeos!
----
+## --- collapse ---
+
+## title: Não tens Youtube? Descarrega estes vídeos!
 
 Podes descarregar todos os recursos para este projeto [ao clicar aqui](https://rpf.io/p/pt-PT/ai-images-on-pi-go){:target="_blank"}.
 
---- /collapse ---
+\--- /collapse ---
 
 Bem-vindo ao emocionante mundo de gerar imagens com IA!
 
 Ao seguir estes passos, vais instalar o modelo de gerar imagens chamado Stable Diffusion XL localmente no teu Raspberry Pi. Isto vai permitir que possas criar imagens incríveis de qualquer coisa que possas imaginar!
 
---- collapse ---
----
-title: O que vais precisar
----
+## --- collapse ---
+
+## title: O que vais precisar
 
 - Um Raspberry Pi 4 ou 5 com um cartão micro SD de **pelo menos** 32GB de armazenamento
 - Ligação à internet para o Raspberry Pi
 
---- /collapse ---
+\--- /collapse ---
 
---- collapse ---
----
-title: Porque recomendamos que os alunos mais velhos usem este recurso?
----
+## --- collapse ---
+
+## title: Porque recomendamos que os alunos mais velhos usem este recurso?
 
 É importante entender como podes manter as tuas informações pessoais seguras. A Fundação Raspberry Pi é muito cuidadosa na proteção dos seus dados e da sua privacidade, e é por isso que recomendamos este projeto se tiver mais de 13 anos.
 
@@ -46,4 +43,4 @@ Mas, também, é importante saber que a IA generativa pode, às vezes, criar **c
 
 Diverte-te a aprender e a criar com a IA generativa!
 
---- /collapse ---
+\--- /collapse ---
