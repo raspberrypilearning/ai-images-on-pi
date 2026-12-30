@@ -6,33 +6,30 @@ Questa risorsa didattica non è consigliata agli studenti di età inferiore ai 1
 
 ![L'immagine mostra un primo piano di un gattino arancione e bianco dal pelo soffice, con grandi occhi espressivi e un nasino rosa. Il gattino è sdraiato su una superficie di legno con le zampe raccolte sotto di sé, e indossa un fiocco rosa intorno al collo. Dietro al gattino ci sono rametti di lavanda avvolti in tela grezza, che aggiungono uno sfondo naturale e delicato alla scena. La luce calda esalta la morbidezza del pelo del gattino e crea un’atmosfera accogliente e serena.](images/cat.jpg)
 
---- collapse ---
----
-title: Non riesci ad accedere a YouTube? Scarica i video!
----
+## --- collapse ---
 
-Puoi scaricare tutte le risorse per questo progetto [cliccando qui](https://rpf.io/p/it-IT/ai-images-on-pi-go){:target="_blank"}.
+## title: Non riesci ad accedere a YouTube? Scarica i video!
 
---- /collapse ---
+Puoi scaricare tutte le risorse per questo progetto [cliccando qui](https://rpf.io/p/en/ai-images-on-pi-go){:target="_blank"}.
+
+\--- /collapse ---
 
 Ti diamo il benvenuto nell'affascinante mondo della generazione d'immagini con l'intelligenza artificiale!
 
 Seguendo questi passaggi, installerai localmente sul tuo Raspberry Pi un modello di generazione d'immagini Stable Diffusion XL. Potrai così creare immagini straordinarie di tutto ciò che riesci a immaginare!
 
---- collapse ---
----
-title: Avrai bisogno
----
+## --- collapse ---
+
+## title: Avrai bisogno
 
 - Un Raspberry Pi 4 o 5 con una scheda micro SD con **almeno** 32GB di memoria
 - Accesso a una connessione Internet per il Raspberry Pi
 
---- /collapse ---
+\--- /collapse ---
 
---- collapse ---
----
-title: Perché consigliamo questo progetto agli studenti più grandi?
----
+## --- collapse ---
+
+## titolo: Perché consigliamo questo progetto agli studenti più grandi?
 
 È importante sapere come proteggere le proprie informazioni personali. La Raspberry Pi Foundation ci tiene molto alla sicurezza dei dati e alla privacy, ed è per questo che consigliamo questo progetto solo a chi ha più di 13 anni.
 
@@ -46,4 +43,4 @@ Inoltre, è importante sapere che l'intelligenza artificiale generativa può a v
 
 Divertiti ad imparare e a creare con l'intelligenza artificiale generativa!
 
---- /collapse ---
+\--- /collapse ---
